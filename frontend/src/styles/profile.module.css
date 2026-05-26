@@ -1,0 +1,115 @@
+.page {
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px 59px;
+  width: 100%;
+  max-width: 100%;
+}
+
+.cardHeader {
+  margin-bottom: 32px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #111111;
+}
+
+.input {
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 14px;
+  color: #111111;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.input:focus {
+  border-color: var(--color-primary);
+}
+
+.input::placeholder {
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.input:-webkit-autofill {
+  -webkit-text-fill-color: #6b7280;
+  font-size: 12px;
+}
+
+.button {
+  align-self: flex-start;
+  height: 48px;
+  padding: 0 28px;
+  background: #111111;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+  margin-top: 8px;
+}
+
+.button:hover:not(:disabled) { opacity: 0.85; }
+.button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.error {
+  padding: 10px 14px;
+  background: #fef2f2;
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--color-error);
+}
+
+.successMsg {
+  padding: 10px 14px;
+  background: #f0fdf4;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #16a34a;
+}
+
+/* ===== RESPONSIVE ===== */
+
+
+/* tablette */
+@media (max-width: 768px) {
+  .card { padding: 28px 20px; }
+}

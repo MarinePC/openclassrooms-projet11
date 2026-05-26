@@ -1,0 +1,58 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+:root {
+  /* Couleurs */
+  --color-primary: #D3590B;
+  --color-primary-light: #FFE8D9;
+  --color-muted: #6B7280;
+  --color-button: #1F1F1F;
+  --color-background: #F9FAFB;
+  --color-white: #ffffff;
+  --color-border: #e5e7eb;
+  --color-error: #ef4444;
+  --color-success: #22c55e;
+  --color-surface: #F9FAFB;
+
+  /* Typographie */
+  --font-heading: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+}
+
+body {
+  background-color: var(--color-background);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-button);
+}
+
+h1 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1;
+}
+
+h2, h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1;
+}
+
+nextjs-portal {
+  display: none;
+}

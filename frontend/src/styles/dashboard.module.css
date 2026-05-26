@@ -1,0 +1,501 @@
+.page {
+  width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+  padding: 64px 24px 96px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.title {
+  margin-bottom: 12px;
+
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+  color: #111111;
+}
+
+.subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  color: #4b5563;
+}
+
+.createButton {
+  height: 48px;
+  padding: 0 24px;
+
+  border: none;
+  border-radius: 8px;
+  background: #1f1f1f;
+  color: #ffffff;
+
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.createButton:hover {
+  opacity: 0.85;
+}
+
+/* vues */
+
+.viewSwitcher {
+  margin-top: 44px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.viewButton {
+  height: 42px;
+  padding: 0 16px;
+
+  border: none;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--color-primary);
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+
+  cursor: pointer;
+}
+
+.viewButtonActive {
+  background: var(--color-primary-light);
+  outline: 2px solid transparent;
+}
+
+/* kanban */
+
+.kanbanBoard {
+  margin-top: 36px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.kanbanColumn {
+  min-height: 364px;
+  padding: 24px;
+  border : solid 1px #FFE0E0;
+  border-radius: 8px;
+  background: #FFFFFF;
+}
+
+.columnHeader {
+  margin-bottom: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.columnTitle {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.columnCount {
+  min-width: 26px;
+  height: 22px;
+  padding: 0 8px;
+
+  border-radius: 999px;
+  background: #e5e7eb;
+  color: #6b7280;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 13px;
+}
+
+.columnTasks {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* liste */
+
+.listPanel {
+  margin-top: 36px;
+  padding: 32px;
+
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.listHeader {
+  margin-bottom: 28px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.listTitle {
+  margin-bottom: 8px;
+
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.listSubtitle {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.searchField {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  width: 280px;
+  height: 52px;
+  padding: 0 46px 0 24px;
+
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: #ffffff;
+  color: #111111;
+
+  font-family: var(--font-body);
+  font-size: 14px;
+
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: #8b95a1;
+}
+
+.searchIcon {
+  position: absolute;
+  top: 50%;
+  right: 22px;
+  transform: translateY(-50%);
+
+  color: #8b95a1;
+  font-size: 18px;
+  pointer-events: none;
+}
+
+.listTasks {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* card tache */
+
+.taskCard {
+  padding: 20px;
+
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.taskCardList {
+  padding: 18px 24px;
+}
+
+.taskContent {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.taskText {
+  min-width: 0;
+}
+
+.taskTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.taskTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.taskDescription {
+  margin-top: 8px;
+
+  font-size: 14px;
+  line-height: 1.25;
+  color: #6b7280;
+}
+
+.taskMeta {
+  margin-top: 20px;
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.metaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.metaDivider {
+  width: 1px;
+  height: 14px;
+  background: #d1d5db;
+}
+
+.taskActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 22px;
+  flex-shrink: 0;
+}
+
+.seeButton {
+  width: 88px;
+  height: 44px;
+
+  border: none;
+  border-radius: 8px;
+  background: #1f1f1f;
+  color: #ffffff;
+
+  font-family: var(--font-body);
+  font-size: 14px;
+
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.seeButton:hover {
+  opacity: 0.85;
+}
+
+/* statut */
+
+.statusBadge {
+  min-width: 70px;
+  height: 24px;
+  padding: 0 12px;
+
+  border-radius: 999px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.todo {
+  background: #ffd9df;
+  color: #ef5f6f;
+}
+
+.inProgress {
+  background: #fff0cc;
+  color: #d98700;
+}
+
+.done {
+  background: #d8f8df;
+  color: #16a34a;
+}
+/* menu tache POPover */
+
+.taskMenuWrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.taskMenuPopover {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 280px;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 20px 24px;
+  z-index: 50;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.taskMenuTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111111;
+  margin-bottom: 6px;
+}
+
+.taskMenuDesc {
+  font-size: 13px;
+  color: var(--color-muted);
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.taskMenuLink {
+  font-size: 13px;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.taskMenuLink:hover {
+  text-decoration: underline;
+}
+
+/* ===== ACCESSIBILITÉ ===== */
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* tablette */
+@media (max-width: 1024px) {
+  .page {
+    padding: 48px 32px 80px;
+  }
+
+  .kanbanBoard {
+    grid-template-columns: 1fr;
+  }
+
+  .kanbanColumn {
+    min-height: auto;
+  }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .page {
+    padding: 40px 20px 64px;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .createButton {
+    width: 100%;
+  }
+
+  .listPanel {
+    padding: 24px 20px;
+  }
+
+  .listHeader {
+    flex-direction: column;
+  }
+
+  .searchField,
+  .searchInput {
+    width: 100%;
+  }
+
+  .taskContent {
+    flex-direction: column;
+  }
+
+  .taskActions {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .seeButton {
+    width: 110px;
+  }
+}
+
+
+/* petit mobile */
+@media (max-width: 480px) {
+  .title {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .viewSwitcher {
+    width: 100%;
+  }
+
+  .viewButton {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .kanbanColumn {
+    padding: 20px;
+  }
+
+  .taskCard {
+    padding: 18px;
+  }
+
+  .taskMeta {
+    gap: 6px;
+  }
+}

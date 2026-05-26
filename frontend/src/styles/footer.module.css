@@ -1,0 +1,58 @@
+.footer {
+  height: 68px;
+  background-color: #ffffff;
+  margin-top: auto;
+}
+
+.inner {
+  width: 100%;
+  height: 100%;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.copyright {
+  font-size: 16px;
+  font-weight: 400;
+  color: black;
+}
+
+/* ===== RESPONSIVE ===== */
+
+
+/* tablette */
+@media (max-width: 1024px) {
+  .inner {
+    padding: 0 32px;
+  }
+}
+
+/* mobile */
+@media (max-width: 770px) {
+  .footer {
+    height: auto;
+  }
+
+  .inner {
+    min-height: 68px;
+    padding: 18px 40px;
+    gap: 12px;
+  }
+
+  .logo img {
+    width: 110px;
+    height: auto;
+  }
+
+  .copyright {
+    font-size: 14px;
+  }
+}
